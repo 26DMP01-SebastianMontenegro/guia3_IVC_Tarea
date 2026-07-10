@@ -32,7 +32,9 @@ Algoritmo ControlInventario
     Hasta Que opcion = 5
 FinAlgoritmo
 
-Subproceso RegistrarProducto(matriz Por Referencia)
+Subproceso
+
+RegistrarProducto(matriz Por Referencia)
     Definir i, espacio Como Entero
     Definir cod, nom, cant Como Cadena
     espacio <- -1
@@ -61,7 +63,9 @@ Subproceso RegistrarProducto(matriz Por Referencia)
     FinSi
 FinSubproceso
 
-Subproceso MostrarProductos(matriz Por Referencia)
+Subproceso 
+
+MostrarProductos(matriz Por Referencia)
     Definir i Como Entero
     Definir hayProductos Como Logico
     hayProductos <- Falso
@@ -80,7 +84,9 @@ Subproceso MostrarProductos(matriz Por Referencia)
     FinSi
 FinSubproceso
 
-Subproceso ActualizarProducto(matriz Por Referencia)
+Subproceso 
+
+ActualizarProducto(matriz Por Referencia)
     Definir i, posicion Como Entero
     Definir buscarCodigo, nom, cant Como Cadena
     posicion <- -1
@@ -109,7 +115,9 @@ Subproceso ActualizarProducto(matriz Por Referencia)
     FinSi
 FinSubproceso
 
-Subproceso EliminarProducto(matriz Por Referencia)
+Subproceso 
+
+EliminarProducto(matriz Por Referencia)
     Definir i, posicion Como Entero
     Definir buscarCodigo Como Cadena
     posicion <- -1
